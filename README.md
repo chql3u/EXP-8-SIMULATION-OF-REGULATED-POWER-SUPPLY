@@ -33,6 +33,7 @@ Procedure
 ________________________________________
 Observation
 
+<img width="1535" height="862" alt="LT spice EXP 8" src="https://github.com/user-attachments/assets/21b2aac1-65fa-434a-af25-f4165b4f6082" />
 
 
 
